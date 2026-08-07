@@ -1,0 +1,274 @@
+category,sub_category,key,ja,description
+株価・取引データ,,ticker.history,株価履歴取得,Open（始値）・High（高値）・Low（安値）・Close（終値）・Volume（出来高）を Period（期間）・Interval（間隔）指定で取得
+株価・取引データ,,ticker.history_metadata,履歴メタデータ,通貨・取引所・タイムゾーンなど履歴データの付帯情報
+株価・取引データ,,ticker.fast_info,高速基本情報,現在値・MarketCap（時価総額）などをキャッシュ経由で高速取得
+企業基本情報,,ticker.info,企業情報辞書,企業の基本情報を Dict（辞書）形式で返す。時価総額・PER・配当利回りなど100項目以上を含む
+企業基本情報,,ticker.isin,ISIN コード,ISIN（International Securities Identification Number・国際証券識別番号）。銘柄の国際的な識別コード
+企業基本情報,ticker.info の主なキー,shortName,企業名（短縮）,銘柄の短縮名
+企業基本情報,ticker.info の主なキー,longName,企業名（正式）,銘柄の正式名称
+企業基本情報,ticker.info の主なキー,sector,セクター,GICS（Global Industry Classification Standard・世界産業分類基準）によるセクター分類
+企業基本情報,ticker.info の主なキー,industry,業種,セクター配下の業種分類
+企業基本情報,ticker.info の主なキー,country,国,本社所在国
+企業基本情報,ticker.info の主なキー,website,公式サイト,企業の公式 Web サイト URL
+企業基本情報,ticker.info の主なキー,fullTimeEmployees,従業員数,Full-time（正規雇用）の従業員数
+企業基本情報,ticker.info の主なキー,longBusinessSummary,事業概要,事業内容・製品・サービスの説明文
+企業基本情報,ticker.info の主なキー,marketCap,時価総額,Market Capitalization（時価総額）= 株価 × 発行済株式数
+企業基本情報,ticker.info の主なキー,trailingPE,実績PER,Trailing P/E（株価収益率）。直近12か月の実績 EPS（1株当たり利益）に基づく PER
+企業基本情報,ticker.info の主なキー,forwardPE,予想PER,Forward P/E。アナリスト予想 EPS に基づく PER
+企業基本情報,ticker.info の主なキー,priceToBook,PBR,Price-to-Book Ratio（株価純資産倍率）= 株価 ÷ 1株当たり純資産
+企業基本情報,ticker.info の主なキー,dividendYield,配当利回り,Dividend Yield（配当利回り）= 年間配当金 ÷ 株価
+企業基本情報,ticker.info の主なキー,beta,ベータ値,Beta（ベータ）。市場全体に対する株価の感応度。1.0 が市場と同じ動き
+企業基本情報,ticker.info の主なキー,52WeekChange,52週リターン,過去52週（約1年）の株価変化率
+企業基本情報,ticker.info の主なキー,financialCurrency,財務報告通貨,財務諸表で使用されている通貨（例: USD・JPY）
+株式アクション,,ticker.actions,全アクション履歴,Dividend（配当）・Split（株式分割）の全履歴を一括取得
+株式アクション,,ticker.dividends,配当履歴,過去の Dividend（配当）支払日と金額の一覧
+株式アクション,,ticker.splits,株式分割履歴,過去の Stock Split（株式分割）比率と日付の一覧
+株式アクション,,ticker.capital_gains,キャピタルゲイン履歴,Capital Gains（キャピタルゲイン）分配履歴。主に Mutual Fund（投資信託）向け
+財務三表・損益計算書,,ticker.income_stmt,年次損益計算書,直近4期分の年次 Income Statement（損益計算書）。売上・費用・利益の全体像を把握できる
+財務三表・損益計算書,,ticker.quarterly_income_stmt,四半期損益計算書,直近4四半期分。直近の業績トレンド確認に使う
+財務三表・損益計算書,主要フィールド,TotalRevenue,売上高,商品・サービスの販売で得た総収益
+財務三表・損益計算書,主要フィールド,OperatingRevenue,営業収益,本業からの収益。銀行・保険など業種により TotalRevenue（売上高）と異なる場合あり
+財務三表・損益計算書,主要フィールド,CostOfRevenue,売上原価,売上に直接対応する製造・仕入コスト
+財務三表・損益計算書,主要フィールド,GrossProfit,売上総利益,売上高 − 売上原価。粗利とも呼ばれる
+財務三表・損益計算書,主要フィールド,SellingGeneralAndAdministration,販売費及び一般管理費,営業・マーケティング・管理部門のコスト
+財務三表・損益計算書,主要フィールド,ResearchAndDevelopment,研究開発費,R&D（Research and Development・研究開発）に投じたコスト
+財務三表・損益計算書,主要フィールド,OperatingExpense,営業費用,販管費・研究開発費などの合計
+財務三表・損益計算書,主要フィールド,OperatingIncome,営業利益,本業の利益。売上総利益 − 営業費用
+財務三表・損益計算書,主要フィールド,EBIT,利払・税引前利益,EBIT（Earnings Before Interest and Tax・利払税引前利益）。金利・税制の影響を除いた収益力
+財務三表・損益計算書,主要フィールド,EBITDA,利払・税引・償却前利益,"EBITDA（Earnings Before Interest, Tax, Depreciation and Amortization）。キャッシュ創出力の指標"
+財務三表・損益計算書,主要フィールド,InterestExpense,支払利息,Bond（社債）・借入に対して支払う利息
+財務三表・損益計算書,主要フィールド,InterestIncome,受取利息,保有現金・貸付金から得た利息収入
+財務三表・損益計算書,主要フィールド,PretaxIncome,税引前利益,Corporate Tax（法人税）を引く前の利益
+財務三表・損益計算書,主要フィールド,TaxProvision,法人税等,計上された法人税・住民税・事業税
+財務三表・損益計算書,主要フィールド,NetIncome,純利益,最終利益。税引後・Minority Interest(少数株主持分)控除後
+財務三表・損益計算書,主要フィールド,NetIncomeCommonStockholders,普通株主帰属純利益,Preferred Dividend（優先配当）等を控除した普通株主に帰属する純利益
+財務三表・損益計算書,主要フィールド,BasicEPS,基本EPS,EPS（Earnings Per Share・1株当たり利益）。発行済株式数ベースで算出
+財務三表・損益計算書,主要フィールド,DilutedEPS,希薄化後EPS,Stock Option（ストックオプション）等の潜在株式を加味した1株当たり利益
+財務三表・損益計算書,主要フィールド,BasicAverageShares,基本加重平均株式数,Basic EPS（基本EPS）算出に使う加重平均発行済株式数
+財務三表・損益計算書,主要フィールド,DilutedAverageShares,希薄化後加重平均株式数,Diluted EPS（希薄化後EPS）算出に使う潜在株式込みの加重平均株式数
+財務三表・損益計算書,主要フィールド,ReconciledDepreciation,減価償却費,Fixed Assets（固定資産）の取得コストを耐用年数にわたって費用配分した金額
+財務三表・損益計算書,主要フィールド,DividendPerShare,1株当たり配当金,Common Stock（普通株）1株に対して支払われた配当金額
+財務三表・損益計算書,主要フィールド,TotalExpenses,総費用,CostOfRevenue（売上原価）・OperatingExpense（営業費用）を含むすべての費用合計
+財務三表・貸借対照表,,ticker.balance_sheet,年次貸借対照表,直近4期分の年次 Balance Sheet（貸借対照表）。資産・負債・純資産の構造を把握できる
+財務三表・貸借対照表,,ticker.quarterly_balance_sheet,四半期貸借対照表,直近4四半期分
+財務三表・貸借対照表,主要フィールド,TotalAssets,総資産,企業が保有するすべての Assets（資産）の合計
+財務三表・貸借対照表,主要フィールド,CurrentAssets,流動資産,1年以内に現金化できる Current Assets（流動資産）
+財務三表・貸借対照表,主要フィールド,CashAndCashEquivalents,現金・現金同等物,Cash（現金）および3か月以内に換金可能な短期資産
+財務三表・貸借対照表,主要フィールド,CashCashEquivalentsAndShortTermInvestments,現金・短期投資合計,現金・現金同等物に Short-term Investments（短期投資）を加えた合計
+財務三表・貸借対照表,主要フィールド,AccountsReceivable,売掛金,Accounts Receivable（売掛金）。商品・サービス販売後の未回収債権
+財務三表・貸借対照表,主要フィールド,Inventory,棚卸資産,Inventory（在庫）。原材料・仕掛品・製品の合計
+財務三表・貸借対照表,主要フィールド,NetPPE,有形固定資産（純額）,"PP&E（Property, Plant & Equipment・有形固定資産）から累積減価償却を控除した純額"
+財務三表・貸借対照表,主要フィールド,GrossPPE,有形固定資産（総額）,PP&E（有形固定資産）の取得原価合計
+財務三表・貸借対照表,主要フィールド,Goodwill,のれん,Goodwill（のれん）。M&A（合併・買収）時に支払った超過買収額
+財務三表・貸借対照表,主要フィールド,GoodwillAndOtherIntangibleAssets,のれん・無形資産合計,Goodwill（のれん）と Intangible Assets（無形資産）の合計
+財務三表・貸借対照表,主要フィールド,TotalLiabilitiesNetMinorityInterest,総負債,Minority Interest（少数株主持分）を除く総 Liabilities（負債）
+財務三表・貸借対照表,主要フィールド,CurrentLiabilities,流動負債,1年以内に支払い義務のある Current Liabilities（流動負債）
+財務三表・貸借対照表,主要フィールド,AccountsPayable,買掛金,Accounts Payable（買掛金）。仕入・サービス購入後の未払債務
+財務三表・貸借対照表,主要フィールド,CurrentDebt,短期有利子負債,1年以内に返済期限が来る Current Debt（短期借入・短期社債等）
+財務三表・貸借対照表,主要フィールド,LongTermDebt,長期負債,返済期限1年超の Long-term Debt（長期借入・長期社債等）
+財務三表・貸借対照表,主要フィールド,TotalDebt,総有利子負債,短期・長期を合わせた Total Debt（総有利子負債）
+財務三表・貸借対照表,主要フィールド,NetDebt,純有利子負債,Net Debt（純有利子負債）= 総有利子負債 − 現金・現金同等物
+財務三表・貸借対照表,主要フィールド,StockholdersEquity,株主資本,Stockholders' Equity（株主資本）= 総資産 − 総負債
+財務三表・貸借対照表,主要フィールド,CommonStockEquity,普通株主資本,Common Stock Equity（普通株主資本）。Preferred Stock（優先株）分を除いた株主資本
+財務三表・貸借対照表,主要フィールド,RetainedEarnings,利益剰余金,Retained Earnings（利益剰余金）。過去からの累積純利益の留保分
+財務三表・貸借対照表,主要フィールド,TreasuryStock,自己株式,Treasury Stock（自己株式）。市場から買い戻した自社株（株主資本のマイナス）
+財務三表・貸借対照表,主要フィールド,WorkingCapital,運転資本,Working Capital（運転資本）= 流動資産 − 流動負債。短期の支払い余力
+財務三表・貸借対照表,主要フィールド,TangibleBookValue,有形純資産,Tangible Book Value（有形純資産）= 株主資本 − 無形資産・のれん
+財務三表・貸借対照表,主要フィールド,InvestedCapital,投下資本,Invested Capital（投下資本）= 有利子負債 + 株主資本。事業に投下された資本合計
+財務三表・キャッシュフロー,,ticker.cashflow,年次キャッシュフロー,直近4期分の年次 Cash Flow Statement（キャッシュフロー計算書）。現金の動きを3区分で把握
+財務三表・キャッシュフロー,,ticker.quarterly_cashflow,四半期キャッシュフロー,直近4四半期分
+財務三表・キャッシュフロー,主要フィールド,OperatingCashFlow,営業活動CF,Operating Cash Flow（営業活動キャッシュフロー）。本業で生み出した現金
+財務三表・キャッシュフロー,主要フィールド,InvestingCashFlow,投資活動CF,Investing Cash Flow（投資活動キャッシュフロー）。設備投資・M&A 等の現金
+財務三表・キャッシュフロー,主要フィールド,FinancingCashFlow,財務活動CF,Financing Cash Flow（財務活動キャッシュフロー）。借入・配当・自社株買い等の現金
+財務三表・キャッシュフロー,主要フィールド,FreeCashFlow,フリーCF,Free Cash Flow（フリーキャッシュフロー）= 営業CF − CAPEX（設備投資）。企業の自由裁量現金
+財務三表・キャッシュフロー,主要フィールド,CapitalExpenditure,設備投資,CAPEX（Capital Expenditure・設備投資）。固定資産の取得・更新に使った現金
+財務三表・キャッシュフロー,主要フィールド,Depreciation,減価償却費,Depreciation（減価償却費）。現金流出を伴わない費用として営業CF に加算
+財務三表・キャッシュフロー,主要フィールド,DepreciationAndAmortization,減価償却・償却費合計,Depreciation（減価償却）+ Amortization（無形資産償却）の合計
+財務三表・キャッシュフロー,主要フィールド,StockBasedCompensation,株式報酬,Stock-Based Compensation（株式報酬）。現金流出なしの非現金費用
+財務三表・キャッシュフロー,主要フィールド,ChangeInWorkingCapital,運転資本変動,Working Capital（運転資本）の増減。売掛金・棚卸資産・買掛金などの変動
+財務三表・キャッシュフロー,主要フィールド,ChangeInReceivables,売掛金増減,Receivables（売掛金）の期中増減
+財務三表・キャッシュフロー,主要フィールド,ChangeInInventory,棚卸資産増減,Inventory（棚卸資産）の期中増減
+財務三表・キャッシュフロー,主要フィールド,ChangeInAccountPayable,買掛金増減,Accounts Payable（買掛金）の期中増減
+財務三表・キャッシュフロー,主要フィールド,DeferredIncomeTax,繰延税金,Deferred Tax（繰延税金）。税務上の費用と会計上の費用の時間差による調整
+財務三表・キャッシュフロー,主要フィールド,CommonStockDividendPaid,普通配当金支払,Common Stock Dividend（普通配当金）として支払った現金
+財務三表・キャッシュフロー,主要フィールド,RepurchaseOfCapitalStock,自社株買い,Share Buyback（自社株買い）に使った現金（マイナス表示）
+財務三表・キャッシュフロー,主要フィールド,LongTermDebtIssuance,長期借入実行,Long-term Debt（長期借入・社債）の新規調達額
+財務三表・キャッシュフロー,主要フィールド,LongTermDebtPayments,長期借入返済,Long-term Debt（長期借入・社債）の返済額（マイナス表示）
+財務三表・キャッシュフロー,主要フィールド,ChangesInCash,現金増減額,当期の現金・現金同等物の増減合計
+財務三表・キャッシュフロー,主要フィールド,BeginningCashPosition,期首現金残高,期首時点の Cash Position（現金残高）
+財務三表・キャッシュフロー,主要フィールド,EndCashPosition,期末現金残高,期末時点の Cash Position（現金残高）
+アナリスト・評価情報,,ticker.recommendations,アナリスト推奨履歴,各証券会社アナリストによる Buy（買い）・Hold（中立）・Sell（売り）等の推奨履歴
+アナリスト・評価情報,,ticker.recommendations_summary,推奨サマリー,直近の推奨件数を Buy・Hold・Sell 等に集計したサマリー
+アナリスト・評価情報,,ticker.upgrades_downgrades,格上げ・格下げ履歴,Upgrade（格上げ）・Downgrade（格下げ）の履歴と対象アナリスト
+アナリスト・評価情報,,ticker.analyst_price_targets,アナリスト目標株価,アナリストの Price Target（目標株価）の最高・平均・最低値
+アナリスト・評価情報,,ticker.earnings_estimate,収益予想,アナリストのコンセンサスによる Earnings（収益）予想
+アナリスト・評価情報,,ticker.eps_trend,EPSトレンド,EPS（Earnings Per Share・1株当たり利益）予想の直近トレンド
+アナリスト・評価情報,,ticker.eps_revisions,EPS修正履歴,EPS 予想の上方・下方 Revision（修正）履歴
+アナリスト・評価情報,,ticker.growth_estimates,成長率予想,売上高・EPS の Growth Rate（成長率）予想
+アナリスト・評価情報,,ticker.earnings_history,過去の決算実績,過去の Earnings（決算）における予想と実績の比較
+株主情報,,ticker.major_holders,主要株主,個人・機関投資家等の保有割合の内訳
+株主情報,,ticker.institutional_holders,機関投資家保有状況,Institutional Investor（機関投資家）別の保有株数・保有比率
+株主情報,,ticker.mutualfund_holders,投資信託保有状況,Mutual Fund（投資信託）別の保有株数・保有比率
+株主情報,,ticker.insider_transactions,インサイダー取引履歴,Insider（役員・大株主等の内部者）による売買の履歴
+株主情報,,ticker.insider_purchases,インサイダー買収履歴,Insider（内部者）による買い取引の履歴
+株主情報,,ticker.insider_roster_holders,インサイダー登録保有者,Insider として登録された保有者の一覧
+イベント・カレンダー,,ticker.calendar,イベントカレンダー,決算発表日・Dividend（配当）支払日・Ex-Dividend Date（配当落ち日）などの予定
+イベント・カレンダー,,ticker.earnings_dates,決算発表日一覧,過去・今後の Earnings Date（決算発表日）の一覧
+ニュース,,ticker.news,関連ニュース一覧,タイトル・URL・Publisher（出版社）・Ticker（関連銘柄）などを含む最新ニュース一覧
+オプション取引,,ticker.options,満期日一覧,取引可能な Option（オプション）の Expiration Date（満期日）一覧
+オプション取引,,ticker.option_chain,オプションチェーン,指定満期日の Calls（コール・買う権利）と Puts（プット・売る権利）の詳細データ
+その他,,ticker.sec_filings,SEC提出書類,SEC（Securities and Exchange Commission・米国証券取引委員会）への提出書類一覧（米国株のみ）
+その他,,ticker.sustainability,ESGスコア,ESG（Environment・Social・Governance）に関するサステナビリティスコア
+その他,,ticker.funds_data,ファンド情報,ETF（Exchange Traded Fund・上場投資信託）・Mutual Fund（投資信託）向けの保有銘柄・運用情報
+企業基本情報,,address1,所在地（住所1）,本社所在地の住所1行目
+企業基本情報,,city,所在地（市区町村）,本社所在地の市区町村
+企業基本情報,,zip,郵便番号,本社所在地の郵便番号
+企業基本情報,,phone,電話番号,本社の代表電話番号
+企業基本情報,,industryDisp,業種（表示名）,業種の表示用ラベル（industry と近いが表記が異なる場合あり）
+企業基本情報,,industryKey,業種キー,yfinance 内部の業種識別子（industry_mapping.csv の key 列と対応）
+企業基本情報,,sectorDisp,セクター（表示名）,セクターの表示用ラベル
+企業基本情報,,sectorKey,セクターキー,yfinance 内部のセクター識別子（sector_mapping.csv の key 列と対応）
+企業基本情報,,irWebsite,IR サイト URL,投資家向け情報ページの URL
+株価・取引データ,,currentPrice,現在値,直近取引価格
+株価・取引データ,,previousClose,前日終値,前営業日の終値
+株価・取引データ,,open,始値,当日の始値
+株価・取引データ,,dayHigh,当日高値,当日ここまでの高値
+株価・取引データ,,dayLow,当日安値,当日ここまでの安値
+株価・取引データ,,volume,出来高,当日の売買高（株数）
+株価・取引データ,,averageVolume,平均出来高,平均日次売買高
+株価・取引データ,,averageVolume10days,10日平均出来高,直近10営業日の平均日次売買高
+株価・取引データ,,averageDailyVolume10Day,10日平均出来高（別名）,averageVolume10days と同値の別名
+株価・取引データ,,averageDailyVolume3Month,3か月平均出来高,直近3か月の平均日次売買高
+株価・取引データ,,ask,売気配,売り注文の最良気配値
+株価・取引データ,,askSize,売気配数量,売気配の注文株数
+株価・取引データ,,bid,買気配,買い注文の最良気配値
+株価・取引データ,,bidSize,買気配数量,買気配の注文株数
+株価・取引データ,,regularMarketPrice,通常時間の現在値,通常取引時間の直近値（currentPrice と同値）
+株価・取引データ,,regularMarketOpen,通常時間の始値,通常取引時間の始値（open と同値）
+株価・取引データ,,regularMarketPreviousClose,通常時間の前日終値,通常取引時間の前日終値（previousClose と同値）
+株価・取引データ,,regularMarketDayHigh,通常時間の当日高値,通常取引時間の当日高値（dayHigh と同値）
+株価・取引データ,,regularMarketDayLow,通常時間の当日安値,通常取引時間の当日安値（dayLow と同値）
+株価・取引データ,,regularMarketDayRange,当日値幅,当日安値-高値のレンジ表記
+株価・取引データ,,regularMarketVolume,通常時間の出来高,通常取引時間の出来高（volume と同値）
+株価・取引データ,,regularMarketChange,前日比（円）,前日終値との差額
+株価・取引データ,,regularMarketChangePercent,前日比（%）,前日終値からの変化率（%）
+株価・取引データ,,regularMarketTime,通常時間の直近更新時刻,通常取引の直近取引時刻（Unix エポック秒）
+株価・取引データ,,priceHint,価格表示の小数点桁数,価格表示に推奨される小数点以下桁数
+株価・取引データ,,tradeable,取引可能フラグ,この銘柄が取引可能かどうか（true/false）
+株価・取引データ,,triggerable,アラート設定可能フラグ,価格アラートの設定が可能かどうか（true/false）
+株価・取引データ,,quoteSourceName,気配ソース名,気配情報の提供元（例: Delayed Quote）
+株価テクニカル,,fiftyTwoWeekHigh,52週高値,直近52週間の高値
+株価テクニカル,,fiftyTwoWeekLow,52週安値,直近52週間の安値
+株価テクニカル,,fiftyTwoWeekRange,52週レンジ,52週安値-高値のレンジ表記
+株価テクニカル,,fiftyTwoWeekHighChange,52週高値からの差,52週高値から現在値までの変化額
+株価テクニカル,,fiftyTwoWeekHighChangePercent,52週高値からの変化率,52週高値から現在値までの変化率
+株価テクニカル,,fiftyTwoWeekLowChange,52週安値からの差,52週安値から現在値までの変化額
+株価テクニカル,,fiftyTwoWeekLowChangePercent,52週安値からの変化率,52週安値から現在値までの変化率
+株価テクニカル,,fiftyTwoWeekChangePercent,52週リターン（%）,52週間の株価変化率
+株価テクニカル,,fiftyDayAverage,50日移動平均,直近50営業日の終値平均
+株価テクニカル,,fiftyDayAverageChange,50日平均からの差,50日平均から現在値までの変化額
+株価テクニカル,,fiftyDayAverageChangePercent,50日平均からの変化率,50日平均から現在値までの変化率
+株価テクニカル,,twoHundredDayAverage,200日移動平均,直近200営業日の終値平均
+株価テクニカル,,twoHundredDayAverageChange,200日平均からの差,200日平均から現在値までの変化額
+株価テクニカル,,twoHundredDayAverageChangePercent,200日平均からの変化率,200日平均から現在値までの変化率
+株価テクニカル,,allTimeHigh,上場来高値,上場以来の最高値
+株価テクニカル,,allTimeLow,上場来安値,上場以来の最安値
+株価テクニカル,,SandP52WeekChange,S&P500 の52週変化率,同期間の S&P500 指数の変化率（相対比較用）
+評価指標,,trailingEps,EPS（実績）,過去12か月の1株あたり純利益
+評価指標,,epsTrailingTwelveMonths,EPS（実績・別名）,trailingEps と同値の別名
+評価指標,,forwardEps,EPS（予想）,来期の1株あたり純利益予想
+評価指標,,epsForward,EPS（予想・別名）,forwardEps と同値の別名
+評価指標,,bookValue,BPS（1株あたり純資産）,1株あたり簿価純資産
+評価指標,,priceToSalesTrailing12Months,PSR（実績）,株価売上高倍率（過去12か月）
+評価指標,,enterpriseToEbitda,EV/EBITDA,企業価値の EBITDA 倍率
+評価指標,,enterpriseToRevenue,EV/Revenue,企業価値の売上高倍率
+評価指標,,pegRatio,PEG レシオ,PER を利益成長率で除した指標
+評価指標,,trailingPegRatio,PEG レシオ（実績）,実績ベースの PEG レシオ
+評価指標,,ebitdaMargins,EBITDA マージン,EBITDA を売上高で除した比率
+評価指標,,grossMargins,売上総利益率,売上総利益を売上高で除した比率
+評価指標,,operatingMargins,営業利益率,営業利益を売上高で除した比率
+評価指標,,profitMargins,純利益率,純利益を売上高で除した比率
+評価指標,,returnOnAssets,ROA（総資産利益率）,純利益を総資産で除した比率
+評価指標,,returnOnEquity,ROE（自己資本利益率）,純利益を株主資本で除した比率
+評価指標,,revenueGrowth,売上高成長率,前期比の売上高成長率
+評価指標,,revenuePerShare,1株あたり売上高,売上高を発行済株式数で除した値
+評価指標,,earningsGrowth,利益成長率,前期比の純利益成長率
+評価指標,,earningsQuarterlyGrowth,四半期利益成長率,前年同期比の四半期純利益成長率
+評価指標,,debtToEquity,負債資本倍率（D/E）,有利子負債を株主資本で除した比率
+評価指標,,currentRatio,流動比率,流動資産を流動負債で除した比率
+評価指標,,quickRatio,当座比率,当座資産を流動負債で除した比率
+財務規模,,ebitda,EBITDA,利払前・税引前・減価償却前利益
+財務規模,,enterpriseValue,EV（企業価値）,株式時価総額+有利子負債-現金同等物
+財務規模,,totalRevenue,売上高（総額）,売上高の総額
+財務規模,,grossProfits,売上総利益,売上高-売上原価
+財務規模,,netIncomeToCommon,普通株主帰属純利益,普通株主に帰属する純利益
+財務規模,,operatingCashflow,営業キャッシュフロー,営業活動によるキャッシュフロー
+財務規模,,freeCashflow,フリーキャッシュフロー,営業キャッシュフロー-設備投資
+財務規模,,totalCash,現金・現金同等物,貸借対照表上の現金・現金同等物
+財務規模,,totalCashPerShare,1株あたり現金,現金・現金同等物を発行済株式数で除した値
+財務規模,,totalDebt,有利子負債,貸借対照表上の有利子負債合計
+財務規模,,nonDilutedMarketCap,非希薄化時価総額,転換社債等の希薄化を考慮しない時価総額
+配当,,dividendRate,年間配当額,直近1年間の配当額の合計
+配当,,exDividendDate,配当落ち日,直近の権利落ち日（Unix エポック秒）
+配当,,lastDividendDate,直近配当日,直近の配当支払日（Unix エポック秒）
+配当,,lastDividendValue,直近配当額,直近1回の配当額
+配当,,trailingAnnualDividendRate,実績年間配当額,過去12か月の配当額合計
+配当,,trailingAnnualDividendYield,実績配当利回り,過去12か月配当額 / 現在値
+配当,,fiveYearAvgDividendYield,5年平均配当利回り,直近5年間の平均配当利回り（%）
+配当,,payoutRatio,配当性向,配当額を純利益で除した比率
+アナリスト・評価情報,,targetHighPrice,アナリスト目標株価（高値）,アナリスト予想の目標株価の最高値
+アナリスト・評価情報,,targetLowPrice,アナリスト目標株価（安値）,アナリスト予想の目標株価の最安値
+アナリスト・評価情報,,targetMeanPrice,アナリスト目標株価（平均）,アナリスト予想の目標株価の平均値
+アナリスト・評価情報,,targetMedianPrice,アナリスト目標株価（中央値）,アナリスト予想の目標株価の中央値
+アナリスト・評価情報,,recommendationKey,投資判断（キー）,アナリスト推奨の英語キー（buy / hold / sell 等）
+アナリスト・評価情報,,recommendationMean,投資判断（平均スコア）,アナリスト推奨の平均スコア（1=強気買い ～ 5=強気売り）
+アナリスト・評価情報,,averageAnalystRating,アナリスト平均レーティング,アナリスト平均レーティング表記（例: 1.7 - Buy）
+アナリスト・評価情報,,numberOfAnalystOpinions,アナリスト数,評価しているアナリストの人数
+リスクスコア,,auditRisk,監査リスクスコア,監査に関するガバナンスリスクスコア（1が低リスク・10が高リスク）
+リスクスコア,,boardRisk,取締役会リスクスコア,取締役会構成に関するリスクスコア（1-10）
+リスクスコア,,compensationRisk,報酬リスクスコア,役員報酬に関するリスクスコア（1-10）
+リスクスコア,,shareHolderRightsRisk,株主権利リスクスコア,株主権利に関するリスクスコア（1-10）
+リスクスコア,,overallRisk,総合リスクスコア,ガバナンス総合リスクスコア（1-10）
+株主情報,,sharesOutstanding,発行済株式数,発行済株式数の総数
+株主情報,,floatShares,浮動株式数,市場に流通している株式数
+株主情報,,impliedSharesOutstanding,暗示的発行済株式数,転換等を含めた発行済株式数の推定値
+株主情報,,heldPercentInsiders,インサイダー保有比率,経営陣・従業員が保有する株式の比率
+株主情報,,heldPercentInstitutions,機関投資家保有比率,機関投資家が保有する株式の比率
+株主情報,,companyOfficers,役員一覧,役員情報のリスト（辞書のリスト）
+株主情報,,executiveTeam,経営陣,経営陣情報のリスト（空の場合あり）
+イベント・カレンダー,,earningsTimestamp,直近決算発表時刻,直近決算の発表時刻（Unix エポック秒）
+イベント・カレンダー,,earningsTimestampStart,次期決算発表時刻（開始）,次期決算発表の開始時刻（Unix エポック秒）
+イベント・カレンダー,,earningsTimestampEnd,次期決算発表時刻（終了）,次期決算発表の終了時刻（Unix エポック秒）
+イベント・カレンダー,,earningsCallTimestampStart,決算説明会開始時刻,決算説明会の開始時刻（Unix エポック秒）
+イベント・カレンダー,,earningsCallTimestampEnd,決算説明会終了時刻,決算説明会の終了時刻（Unix エポック秒）
+イベント・カレンダー,,isEarningsDateEstimate,決算日は推定値か,決算発表日が推定値かどうか（true/false）
+イベント・カレンダー,,lastFiscalYearEnd,前期決算期末日,前期の会計年度末日（Unix エポック秒）
+イベント・カレンダー,,nextFiscalYearEnd,次期決算期末日,次期の会計年度末日（Unix エポック秒）
+イベント・カレンダー,,mostRecentQuarter,直近四半期末日,直近四半期の期末日（Unix エポック秒）
+イベント・カレンダー,,lastSplitDate,直近株式分割日,直近の株式分割実施日（Unix エポック秒）
+イベント・カレンダー,,lastSplitFactor,直近株式分割比率,直近の株式分割比率の表記（例: 5:1）
+イベント・カレンダー,,compensationAsOfEpochDate,報酬情報基準日,役員報酬情報の基準日（Unix エポック秒）
+イベント・カレンダー,,governanceEpochDate,ガバナンス情報基準日,ガバナンス情報の基準日（Unix エポック秒）
+イベント・カレンダー,,firstTradeDateMilliseconds,上場初値日,上場初値日（Unix エポック ミリ秒）
+市場・取引所メタ,,symbol,ティッカーシンボル,銘柄コード（東証は末尾 .T）
+市場・取引所メタ,,currency,取引通貨,株価の取引通貨（例: JPY）
+市場・取引所メタ,,exchange,取引所コード,取引所コード（例: JPX）
+市場・取引所メタ,,fullExchangeName,取引所名,取引所の正式名称（例: Tokyo）
+市場・取引所メタ,,exchangeTimezoneName,取引所タイムゾーン,取引所のタイムゾーン名（例: Asia/Tokyo）
+市場・取引所メタ,,exchangeTimezoneShortName,取引所タイムゾーン（短縮）,取引所タイムゾーンの短縮表記（例: JST）
+市場・取引所メタ,,gmtOffSetMilliseconds,GMT オフセット（ミリ秒）,取引所タイムゾーンの GMT からのオフセット（ミリ秒）
+市場・取引所メタ,,exchangeDataDelayedBy,データ遅延（分）,データ配信の遅延時間（分）
+市場・取引所メタ,,market,市場コード,市場の内部識別子（例: jp_market）
+市場・取引所メタ,,marketState,市場状態,市場の現在状態（例: REGULAR / CLOSED / PRE）
+市場・取引所メタ,,region,地域コード,"地域コード（例: US, JP）"
+システムメタデータ,,quoteType,銘柄種別,"銘柄種別コード（例: EQUITY, ETF, MUTUALFUND）"
+システムメタデータ,,typeDisp,銘柄種別（表示名）,銘柄種別の表示用ラベル（例: Equity）
+システムメタデータ,,language,言語コード,メタ情報の言語（例: en-US）
+システムメタデータ,,messageBoardId,メッセージボード ID,Yahoo Finance の掲示板 ID
+システムメタデータ,,maxAge,最大キャッシュ秒数,yfinance 内部キャッシュの最大保持秒数
+システムメタデータ,,sourceInterval,データソース更新間隔,気配ソースの更新間隔（秒）
+システムメタデータ,,hasPrePostMarketData,時間外データ有無,時間外取引データの有無（true/false）
+システムメタデータ,,cryptoTradeable,暗号資産取引可能,暗号資産としての取引可能フラグ（株式では常に false）
+システムメタデータ,,esgPopulated,ESG データ有無,ESG 関連データの有無（true/false）
+システムメタデータ,,customPriceAlertConfidence,価格アラート信頼度,価格アラートの信頼度ラベル（例: LOW / HIGH）
+システムメタデータ,,corporateActions,コーポレートアクション,直近のコーポレートアクションのリスト（空の場合あり）

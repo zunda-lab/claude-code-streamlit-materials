@@ -1,0 +1,146 @@
+sector,key,en,ja
+basic-materials,agricultural-inputs,Agricultural Inputs,農業用資材
+basic-materials,aluminum,Aluminum,アルミニウム
+basic-materials,building-materials,Building Materials,建材
+basic-materials,chemicals,Chemicals,化学
+basic-materials,coking-coal,Coking Coal,原料炭
+basic-materials,copper,Copper,銅
+basic-materials,gold,Gold,金
+basic-materials,lumber-wood-production,Lumber & Wood Production,木材・木製品
+basic-materials,other-industrial-metals-mining,Other Industrial Metals & Mining,その他工業金属採掘
+basic-materials,other-precious-metals-mining,Other Precious Metals & Mining,その他貴金属採掘
+basic-materials,paper-paper-products,Paper & Paper Products,紙・紙製品
+basic-materials,silver,Silver,銀
+basic-materials,specialty-chemicals,Specialty Chemicals,特殊化学
+basic-materials,steel,Steel,鉄鋼
+communication-services,advertising-agencies,Advertising Agencies,広告代理店
+communication-services,broadcasting,Broadcasting,放送
+communication-services,electronic-gaming-multimedia,Electronic Gaming & Multimedia,電子ゲーム・マルチメディア
+communication-services,entertainment,Entertainment,エンターテインメント
+communication-services,internet-content-information,Internet Content & Information,インターネットコンテンツ・情報
+communication-services,publishing,Publishing,出版
+communication-services,telecom-services,Telecom Services,電気通信サービス
+consumer-cyclical,apparel-manufacturing,Apparel Manufacturing,アパレル製造
+consumer-cyclical,apparel-retail,Apparel Retail,アパレル小売
+consumer-cyclical,auto-manufacturers,Auto Manufacturers,自動車製造
+consumer-cyclical,auto-parts,Auto Parts,自動車部品
+consumer-cyclical,auto-truck-dealerships,Auto & Truck Dealerships,自動車・トラック販売
+consumer-cyclical,department-stores,Department Stores,百貨店
+consumer-cyclical,footwear-accessories,Footwear & Accessories,靴・アクセサリー
+consumer-cyclical,furnishings-fixtures-appliances,"Furnishings, Fixtures & Appliances",家具・什器・家電
+consumer-cyclical,gambling,Gambling,ギャンブル
+consumer-cyclical,home-improvement-retail,Home Improvement Retail,ホームセンター
+consumer-cyclical,internet-retail,Internet Retail,インターネット小売
+consumer-cyclical,leisure,Leisure,レジャー
+consumer-cyclical,lodging,Lodging,宿泊
+consumer-cyclical,luxury-goods,Luxury Goods,ラグジュアリー商品
+consumer-cyclical,packaging-containers,Packaging & Containers,包装・容器
+consumer-cyclical,personal-services,Personal Services,個人向けサービス
+consumer-cyclical,recreational-vehicles,Recreational Vehicles,レクリエーション用車両
+consumer-cyclical,residential-construction,Residential Construction,住宅建設
+consumer-cyclical,resorts-casinos,Resorts & Casinos,リゾート・カジノ
+consumer-cyclical,restaurants,Restaurants,飲食店
+consumer-cyclical,specialty-retail,Specialty Retail,専門小売
+consumer-cyclical,textile-manufacturing,Textile Manufacturing,繊維製造
+consumer-cyclical,travel-services,Travel Services,旅行サービス
+consumer-defensive,beverages—brewers,Beverages—Brewers,飲料—ビール
+consumer-defensive,beverages—non-alcoholic,Beverages—Non-Alcoholic,飲料—ノンアルコール
+consumer-defensive,beverages—wineries-distilleries,Beverages—Wineries & Distilleries,飲料—ワイン・蒸留酒
+consumer-defensive,confectioners,Confectioners,菓子
+consumer-defensive,discount-stores,Discount Stores,ディスカウントストア
+consumer-defensive,education-training-services,Education & Training Services,教育・研修サービス
+consumer-defensive,farm-products,Farm Products,農産物
+consumer-defensive,food-distribution,Food Distribution,食品流通
+consumer-defensive,grocery-stores,Grocery Stores,食料品店
+consumer-defensive,household-personal-products,Household & Personal Products,家庭用品・パーソナルケア用品
+consumer-defensive,packaged-foods,Packaged Foods,加工食品
+consumer-defensive,tobacco,Tobacco,たばこ
+energy,oil-gas-drilling,Oil & Gas Drilling,石油・ガス採掘
+energy,oil-gas-e&p,Oil & Gas E&P,石油・ガス探鉱・生産
+energy,oil-gas-equipment-services,Oil & Gas Equipment & Services,石油・ガス設備・サービス
+energy,oil-gas-integrated,Oil & Gas Integrated,石油・ガス統合
+energy,oil-gas-midstream,Oil & Gas Midstream,石油・ガス中流
+energy,oil-gas-refining-marketing,Oil & Gas Refining & Marketing,石油・ガス精製・販売
+energy,thermal-coal,Thermal Coal,一般炭
+energy,uranium,Uranium,ウラン
+financial-services,asset-management,Asset Management,資産運用
+financial-services,banks—diversified,Banks—Diversified,銀行—総合
+financial-services,banks—regional,Banks—Regional,銀行—地方
+financial-services,capital-markets,Capital Markets,資本市場
+financial-services,credit-services,Credit Services,クレジットサービス
+financial-services,financial-conglomerates,Financial Conglomerates,金融コングロマリット
+financial-services,financial-data-stock-exchanges,Financial Data & Stock Exchanges,金融データ・証券取引所
+financial-services,insurance-brokers,Insurance Brokers,保険仲介
+financial-services,insurance—diversified,Insurance—Diversified,保険—総合
+financial-services,insurance—life,Insurance—Life,保険—生命
+financial-services,insurance—property-casualty,Insurance—Property & Casualty,保険—損害
+financial-services,insurance—reinsurance,Insurance—Reinsurance,保険—再保険
+financial-services,insurance—specialty,Insurance—Specialty,保険—特殊
+financial-services,mortgage-finance,Mortgage Finance,住宅ローン金融
+financial-services,shell-companies,Shell Companies,シェルカンパニー
+healthcare,biotechnology,Biotechnology,バイオテクノロジー
+healthcare,diagnostics-research,Diagnostics & Research,診断・研究
+healthcare,drug-manufacturers—general,Drug Manufacturers—General,医薬品製造—総合
+healthcare,drug-manufacturers—specialty-generic,Drug Manufacturers—Specialty & Generic,医薬品製造—特殊・ジェネリック
+healthcare,health-information-services,Health Information Services,医療情報サービス
+healthcare,healthcare-plans,Healthcare Plans,ヘルスケアプラン
+healthcare,medical-care-facilities,Medical Care Facilities,医療施設
+healthcare,medical-devices,Medical Devices,医療機器
+healthcare,medical-distribution,Medical Distribution,医療品流通
+healthcare,medical-instruments-supplies,Medical Instruments & Supplies,医療器具・用品
+healthcare,pharmaceutical-retailers,Pharmaceutical Retailers,医薬品小売
+industrials,aerospace-defense,Aerospace & Defense,航空宇宙・防衛
+industrials,airlines,Airlines,航空
+industrials,airports-air-services,Airports & Air Services,空港・航空サービス
+industrials,building-products-equipment,Building Products & Equipment,建設資材・設備
+industrials,business-equipment-supplies,Business Equipment & Supplies,業務用機器・用品
+industrials,conglomerates,Conglomerates,コングロマリット
+industrials,consulting-services,Consulting Services,コンサルティングサービス
+industrials,electrical-equipment-parts,Electrical Equipment & Parts,電気機器・部品
+industrials,engineering-construction,Engineering & Construction,エンジニアリング・建設
+industrials,farm-heavy-construction-machinery,Farm & Heavy Construction Machinery,農業・重機械
+industrials,industrial-distribution,Industrial Distribution,産業流通
+industrials,infrastructure-operations,Infrastructure Operations,インフラ運営
+industrials,integrated-freight-logistics,Integrated Freight & Logistics,総合貨物・物流
+industrials,marine-shipping,Marine Shipping,海運
+industrials,metal-fabrication,Metal Fabrication,金属加工
+industrials,pollution-treatment-controls,Pollution & Treatment Controls,汚染処理・管理
+industrials,railroads,Railroads,鉄道
+industrials,rental-leasing-services,Rental & Leasing Services,レンタル・リースサービス
+industrials,security-protection-services,Security & Protection Services,警備・保護サービス
+industrials,specialty-business-services,Specialty Business Services,専門ビジネスサービス
+industrials,specialty-industrial-machinery,Specialty Industrial Machinery,専門産業機械
+industrials,staffing-employment-services,Staffing & Employment Services,人材派遣・雇用サービス
+industrials,tools-accessories,Tools & Accessories,工具・アクセサリー
+industrials,trucking,Trucking,陸運
+industrials,waste-management,Waste Management,廃棄物管理
+real-estate,real-estate-services,Real Estate Services,不動産サービス
+real-estate,real-estate—development,Real Estate—Development,不動産—開発
+real-estate,real-estate—diversified,Real Estate—Diversified,不動産—総合
+real-estate,reit—diversified,REIT—Diversified,REIT—総合
+real-estate,reit—healthcare-facilities,REIT—Healthcare Facilities,REIT—ヘルスケア施設
+real-estate,reit—hotel-motel,REIT—Hotel & Motel,REIT—ホテル・モーテル
+real-estate,reit—industrial,REIT—Industrial,REIT—工業
+real-estate,reit—mortgage,REIT—Mortgage,REIT—モーゲージ
+real-estate,reit—office,REIT—Office,REIT—オフィス
+real-estate,reit—residential,REIT—Residential,REIT—住宅
+real-estate,reit—retail,REIT—Retail,REIT—小売
+real-estate,reit—specialty,REIT—Specialty,REIT—特殊
+technology,communication-equipment,Communication Equipment,通信機器
+technology,computer-hardware,Computer Hardware,コンピューターハードウェア
+technology,consumer-electronics,Consumer Electronics,家電
+technology,electronic-components,Electronic Components,電子部品
+technology,electronics-computer-distribution,Electronics & Computer Distribution,電子機器・コンピューター流通
+technology,information-technology-services,Information Technology Services,IT サービス
+technology,scientific-technical-instruments,Scientific & Technical Instruments,科学技術機器
+technology,semiconductor-equipment-materials,Semiconductor Equipment & Materials,半導体装置・材料
+technology,semiconductors,Semiconductors,半導体
+technology,software—application,Software—Application,ソフトウェア—アプリケーション
+technology,software—infrastructure,Software—Infrastructure,ソフトウェア—インフラ
+technology,solar,Solar,太陽光
+utilities,utilities—diversified,Utilities—Diversified,公益—総合
+utilities,utilities—independent-power-producers,Utilities—Independent Power Producers,公益—独立系発電
+utilities,utilities—regulated-electric,Utilities—Regulated Electric,公益—規制対象電力
+utilities,utilities—regulated-gas,Utilities—Regulated Gas,公益—規制対象ガス
+utilities,utilities—regulated-water,Utilities—Regulated Water,公益—規制対象水道
+utilities,utilities—renewable,Utilities—Renewable,公益—再生可能エネルギー
